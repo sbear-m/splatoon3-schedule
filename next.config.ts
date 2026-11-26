@@ -15,6 +15,14 @@ const nextConfig: NextConfig = {
       },
     },
   },
+  images: {
+    remotePatterns: [
+      {
+        protocol: "https",
+        hostname: "assets.splatoon3.ink",
+      },
+    ],
+  },
 };
 
 export default nextConfig;
